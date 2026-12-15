@@ -75,7 +75,7 @@
     </ol>
   </div>
 
-  <!-- <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6"></path></svg> -->
+<!-- header -->
 
 
   <nav id="nav" class="h-[600px] w-full bg-[linear-gradient(to_bottom,#0F233A_20%,white_100%)]">
@@ -383,19 +383,40 @@
         </ul>
       </div>
     </div>
-    <div id="java" class="java">
-      <div class="banner-1">
-        <!-- 
-        <picture class="w-full ">
-          <source media="(max-width: 769px)" srcset="jewel-pro-banner-mobile.webp" >
-          <img class=" h-[450px] sm:h-[520px] md:h-[600px] w-full object-cover object-top" id="img1" src="jewel-pro-banner_.webp" alt="">
-        </picture> -->
+     
+    <div class="banner-slider">
+      <div id="java" class="java ">
+        
+        <picture class="block w-full h-[500px] md:h-auto ">
+          <source media="(min-width: 768px)" srcset="jewel-pro-banner_.webp" >
+          <source media="(max-width: 767px)" srcset="jewel-pro-banner-mobile.webp" id="mbl1" >
+          <img  id="img1" src="jewel-pro-banner_.webp" alt="" class=" w-full h-full md:h-auto object-cover img1">
+        </picture>
 
-        <img class="img1" id="img1" src="jewel-pro-banner_.webp" alt="">
-        <img class="img2" id="img2" src="desktop_.webp" alt="">
-        <img class="img3" id="img3" src="voltix-100-desk.webp" alt="">
-        <img class="img4" id="img4" src="voltix-200-desk.webp" alt="">
-        <img class="img5" id="img5" src="glide-desktop-banner.avif" alt="">
+        <picture class="block w-full h-[500px] md:h-auto ">
+          <source media="(min-width: 768px)" srcset="desktop_.webp" >
+          <source media="(max-width: 767px)" srcset="mobile_nexus.webp" id="mbl2" >
+          <img  id="img2" src="desktop_.webp" alt="" class=" w-full h-full md:h-auto object-cover img2">
+        </picture>
+
+        <picture class="block w-full h-[500px] md:h-auto ">
+          <source media="(min-width: 768px)" srcset="voltix-100-desk.webp" >
+          <source media="(max-width: 767px)" srcset="voltix-100-mobile-(1).webp" id="mbl3" >
+          <img  id="img3" src="voltix-100-desk.webp" alt="" class=" w-full h-full md:h-auto object-cover img3">
+        </picture>
+
+ <picture class="block w-full h-[500px] md:h-auto ">
+          <source media="(min-width: 768px)" srcset="voltix-200-desk.webp" >
+          <source media="(max-width: 767px)" srcset="mobile_voltiz-200.webp" id="mbl4" >
+          <img  id="img4" src="voltix-200-desk.webp" alt="" class=" w-full h-full md:h-auto object-cover img4">
+        </picture>
+
+ <picture class="block w-full h-[500px] md:h-auto ">
+          <source media="(min-width: 768px)" srcset="glide-desktop-banner.avif" >
+          <source media="(max-width: 767px)" srcset="glide-mobile-banner.avif" id="mbl5" >
+          <img  id="img5" src="glide-desktop-banner.avif" alt="" class=" w-full h-full md:h-auto object-cover img5">
+        </picture>
+     
       </div>
 
       <button id="btn" class="arrow-btn arrow-btn1" onclick="slider()">
@@ -411,7 +432,8 @@
         </svg>
       </button>
     </div>
-  </nav>
+    </nav>
+ 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.5.2/flowbite.min.js"></script>
 
   <!-- new category section -->
@@ -453,11 +475,11 @@
 
 
   <section class="text-gray-600 body-font">
-    <div class="w-full max-w-none px-0 py-10 mx-0 mt-0 lg:px-4">
+    <div class="  w-full overflow-hidden px-0 py-10 mx-0 mt-0 ">
       <!-- button header -->
 
       <div class="block w-full">
-        <div class="flex items-center mb-6 justify-start  justify-between px-3 sm:px-0 lg:justify-start lg:px-3 gap-6">
+        <div class="flex items-center mb-2 justify-start  justify-between px-3 sm:px-0 lg:justify-start lg:px-3 gap-6">
           <h3 class="text-[1.3rem] font-semibold text-black font-sans ">EVERYON'S Favourite </h3>
           <div class="flex items-center">
             <button
@@ -473,8 +495,8 @@
           </div>
         </div>
       </div>
-      <div class="w-full overflow-x-auto hide-scrollbar">
-    <div class="flex flex-nowrap gap-2 w-max sm:w-full">
+      <div class="w-full overflow-x-auto overflow-y-hidden hide-scrollbar">
+    <div class="flex flex-nowrap gap-2 w-max sm:w-full ">
         <div
           class="shrink-0 w-[80vw] sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2  relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
           <a class="block relative h-[280px]   rounded-xl bg-[#F5F5F5] overflow-hidden">
@@ -685,6 +707,9 @@
           </div>
         </div>
         </div>
+        </div>
+
+  </section>
 
 
 
@@ -696,10 +721,13 @@
 
         </div>
 
+
+          <section class="text-gray-600 body-font">
+    <div class="  w-full overflow-hidden px-0 py-10 mx-0 mt-0 ">
         <!-- button header -->
 
         <div class="block w-full">
-          <div class="flex items-center justify-start  justify-between px-3 sm:px-0 lg:justify-start lg:px-3 gap-6">
+          <div class="flex items-center justify-start mb-2 justify-between px-3 sm:px-0 lg:justify-start lg:px-3 gap-6">
             <h3 class="text-[1.3rem] font-semibold text-black font-sans">BEST OFFERS </h3>
             <div class="flex items-center">
               <button
@@ -717,8 +745,10 @@
           </div>
         </div>
 
+          <div class="w-full overflow-x-auto overflow-y-hidden hide-scrollbar">
+         <div class="flex flex-nowrap gap-2 w-max sm:w-full ">
         <div
-          class=" sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2 w-full relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
+          class="shrink-0 w-[80vw] sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2  relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
           <a class="block relative h-[280px]   rounded-xl bg-[#F5F5F5]  overflow-hidden">
             <img alt="ecommerce" id="product5" class="object-cover object-center  w-full h-full block"
               src="product5.avif">
@@ -772,7 +802,7 @@
 
 
         <div
-          class=" sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2 w-full relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
+          class="shrink-0 w-[80vw] sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2  relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
           <a class="block relative h-[280px]   rounded-xl bg-[#F5F5F5]  overflow-hidden">
             <img alt="ecommerce" id="product6" class="object-cover object-center  w-full h-full block"
               src="product6.webp">
@@ -826,7 +856,7 @@
 
 
         <div
-          class=" sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2 w-full relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
+          class="shrink-0 w-[80vw] sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2  relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
           <a class="block relative h-[280px]   rounded-xl bg-[#F5F5F5]  overflow-hidden">
             <img alt="ecommerce" id="product7" class="object-cover object-center  w-full h-full block"
               src="product7.webp">
@@ -879,7 +909,7 @@
         </div>
 
         <div
-          class=" sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2 w-full relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
+          class="shrink-0 w-[80vw] sm:w-[calc(50%-4px)] lg:w-[calc(25%-6px)] p-2 relative border border-gray-400 shadow-sm shadow-gray-300 rounded-xl">
           <a class="block relative h-[280px]   rounded-xl bg-[#F5F5F5]  overflow-hidden">
             <img alt="ecommerce" id="product8" class="object-cover object-center  w-full h-full block"
               src="product8.webp">
@@ -932,10 +962,13 @@
         </div>
       </div>
     </div>
-
+    </div>
+</div>
 
   </section>
 
+
+  
 
   <script src="script.js"></script>
 </body>

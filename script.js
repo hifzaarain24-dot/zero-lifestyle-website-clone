@@ -4,6 +4,17 @@ let myimg3 = document.getElementById("img3")
 let myimg4 = document.getElementById("img4")
 let myimg5 = document.getElementById("img5")
 
+
+let mbl1 = document.getElementById("mbl1")
+let mbl2 = document.getElementById("mbl2")
+let mbl3 = document.getElementById("mbl3")
+let mbl4 = document.getElementById("mbl4")
+let mbl5 = document.getElementById("mbl5")
+
+let mbl_img = [mbl1,mbl2,mbl3,mbl4,mbl5];
+
+
+
 let mybutton = document.getElementById("btn")
 
 let color1 =   "linear-gradient(to bottom, #0B1F36 20%, white 100%)";
@@ -15,7 +26,14 @@ let color4 =   "linear-gradient(to bottom, #08413D 20%, white 100%)";
 
 let mycolors =  [color1, color5, color3, color2, color4];
 
-let myimgarray  = [ myimg1 , myimg5, myimg3 , myimg2 , myimg4]
+// let myimgarray  = [ myimg1 , myimg5, myimg3 , myimg2 , myimg4]
+
+
+let myimgarray = document.querySelectorAll(".java picture ");
+myimgarray.forEach((pic, index) => {
+    pic.style.display = index === 0 ? "block" : "none";
+});
+
 
 
 let navcolor = document.getElementById("nav");
@@ -25,27 +43,29 @@ let currentIndex = 0
 function slider() {
 
 currentIndex++
-if (currentIndex >= myimgarray.length) {
-
-    currentIndex = 0;
+if (currentIndex >= myimgarray.length || currentIndex >= mbl_img.length ) {
+  
+  currentIndex = 0;
 }
 for (let i = 0; i < myimgarray.length; i++) {
-    if (i === currentIndex) {
-      myimgarray[i].style.display = "block"
-      myimgarray[i].style.opacity = 1;
-
+  if (i === currentIndex) {
+    myimgarray[i].style.display = "block"
+  
     navcolor.style.background = mycolors[currentIndex];
-
-}
-else {
-  myimgarray[i].style.display = "none"
-   myimgarray[i].style.opacity = 0;
    
+  }
+  
+  else {
+    myimgarray[i].style.display = "none"
+    
+    
+  }
+  myimgarray[i].style.display =
+    i === currentIndex ? "block" : "none";
+  if (currentIndex== 0) {
+    navcolor.style.background ="linear-gradient(to bottom, #510c10 20%, white 100%)";
+  }
 
-}
-if (currentIndex== 0) {
-  navcolor.style.background ="linear-gradient(to bottom, #510c10 20%, white 100%)";
-}
 }
 };
 
