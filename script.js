@@ -17,14 +17,14 @@ let mbl_img = [mbl1,mbl2,mbl3,mbl4,mbl5];
 
 let mybutton = document.getElementById("btn")
 
-let color1 =   "linear-gradient(to bottom, #0B1F36 20%, white 100%)";
+let color1 =   "linear-gradient(to bottom, #510c10 20%, white 100%)";
 let color5 =   "linear-gradient(to bottom, #4E9F94 20%, white 100%)";
 let color3 =   "linear-gradient(to bottom, #0B1F36 20%, white 100%)";
 let color2 =   "linear-gradient(to bottom, #5B559E 20%, white 100%)";
 let color4 =   "linear-gradient(to bottom, #08413D 20%, white 100%)";
 // let color6 =   "linear-gradient(to bottom, #510c10 20%, white 100%)";
 
-let mycolors =  [color1, color5, color3, color2, color4];
+let mycolors =  [color1, color2, color3, color4, color5];
 
 // let myimgarray  = [ myimg1 , myimg5, myimg3 , myimg2 , myimg4]
 
@@ -62,7 +62,7 @@ for (let i = 0; i < myimgarray.length; i++) {
   }
   myimgarray[i].style.display =
     i === currentIndex ? "block" : "none";
-  if (currentIndex== 0) {
+  if (currentIndex== 0 ) {
     navcolor.style.background ="linear-gradient(to bottom, #510c10 20%, white 100%)";
   }
 
@@ -130,17 +130,26 @@ product.img.addEventListener("mouseout", function() {
  });
 // moving glow  btn
 
- let btn = document.getElementById("myBtn");
-let glow = document.getElementById("glow");
+ let btn = document.querySelectorAll(".myBtn");
 
-btn.addEventListener("mousemove", (e) => {
-    let rect = btn.getBoundingClientRect();
+ 
+let glow = document.querySelectorAll(".glow");
 
-    glow.style.left = (e.clientX - rect.left - 32) + "px";
-    glow.style.top = (e.clientY - rect.top - 32) + "px";
+btn.forEach((button ,index) => {
+   button.addEventListener("mousemove", (e) => {
+    let rect = button.getBoundingClientRect();
+
+
+    glow[index].style.left = (e.clientX - rect.left - 32) + "px";
+    glow[index].style.top = (e.clientY - rect.top - 32) + "px";
 });
 
-btn.addEventListener("mouseleave", () => {
-    glow.style.left = "-100px";
-    glow.style.top = "-100px";
-});
+}); 
+
+
+btn.forEach((button ,index) => {
+button.addEventListener("mouseleave", () => {
+    glow[index].style.left = "-100px";
+    glow[index].style.top = "-100px";
+})
+})

@@ -201,3 +201,12 @@ height: auto;
     scrollbar-width: none;
     
 }
+.myBtn {
+    position: relative;
+    overflow: hidden;
+}
+
+.glow {
+    position: absolute;
+    pointer-events: none;
+}
